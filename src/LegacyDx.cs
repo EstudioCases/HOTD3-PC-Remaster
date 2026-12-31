@@ -26,7 +26,7 @@ namespace Cases.Patch
             var req=(HttpWebRequest)WebRequest.Create(Package);
             req.AllowAutoRedirect=false;
             req.Timeout=30000; req.ReadWriteTimeout=30000;
-            req.UserAgent="EC-PC-Setup/296";
+            req.UserAgent="EC-PC-Setup/297";
             using(var reg=cancel.Register(()=>req.Abort()))
             using(var web=req.GetResponse())
             using(var input=web.GetResponseStream())

@@ -4,7 +4,7 @@
 
 ## Instalar
 
-1. Cierra el juego. Abre **HOTD3-PC-Remaster-296-x64.exe** y pulsa **ES**. No necesita permisos de administrador. El instalador no lleva firma digital: comprueba la suma SHA-256 publicada antes de abrirlo.
+1. Cierra el juego. Abre **HOTD3-PC-Remaster-297-x64.exe** y pulsa **ES**. No necesita permisos de administrador. El instalador no lleva firma digital: comprueba la suma SHA-256 publicada antes de abrirlo.
 2. En **Copia original de PC**, selecciona la carpeta que contiene `exe\hod3pc.exe`, `fs`, `fs2`, `media` y `mvi`. Si tienes la edición europea, se buscará en la ruta habitual de SEGA. **Comprobar copia** verifica 624 archivos sin instalar.
 3. En **Carpeta nueva de destino**, elige una ubicación con permiso de escritura. El botón **Elegir** propone una carpeta nueva dentro de la ubicación seleccionada. No uses la carpeta del juego original, sus subcarpetas ni una carpeta que ya exista.
 4. Escoge **Completa / HD** (reserva 1,5 GB) o **Ligera / PC** (600 MB). La primera reconstruye escenarios, interfaz y escopeta mediante filtros locales sin IA. La segunda conserva las texturas originales y usa ajustes más ligeros. Ambas incluyen campaña, pausa, opciones, trofeos y EC Play. Para pasar de Ligera a Completa haz una nueva instalación.
@@ -14,6 +14,8 @@
 Windows 10/11 x64, .NET Framework 4.8 para el asistente y una GPU compatible con Direct3D 9 y Shader Model 3.0. No se necesita .NET 8 x86. El motor es nativo AMD64 y no ejecuta el juego de 32 bits. No necesita un emulador.
 
 ## Jugar
+
+**Menú 297.** La selección responde durante las transiciones. Usa la rueda para recorrer filas o, en la columna izquierda de Opciones, para cambiar de sección. Pulsa las flechas de un valor para cambiarlo. Mantén el stick o la cruceta para recorrer una lista más deprisa. El menú adapta la animación a la pantalla hasta 144 Hz sin cambiar la velocidad del juego.
 
 - **Intro** confirma, **Esc** vuelve o abre la pausa, **F3** cambia el idioma del menú, **F4** abre EC Play y **F6** muestra el rendimiento. **F11** o **Alt+Intro** alternan la pantalla completa.
 - **J1:** ratón para apuntar, clic izquierdo para disparar y derecho para recargar. Con mando XInput, usa el stick izquierdo, RT para disparar, LT o X para recargar y Start.

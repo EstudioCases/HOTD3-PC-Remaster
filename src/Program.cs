@@ -15,8 +15,8 @@ using System.Text;
 [assembly: AssemblyDescription("Unofficial PC patch installer / Instalador no oficial de PC")]
 [assembly: AssemblyCompany("Estudio Cases")]
 [assembly: AssemblyProduct("HOTD3 PC Remaster")]
-[assembly: AssemblyVersion("296.0.0.0")]
-[assembly: AssemblyFileVersion("296.0.0.0")]
+[assembly: AssemblyVersion("297.0.0.0")]
+[assembly: AssemblyFileVersion("297.0.0.0")]
 
 namespace Cases.Patch
 {
@@ -25,7 +25,7 @@ namespace Cases.Patch
         [DllImport("kernel32")]
         static extern bool SetDefaultDllDirectories(uint flags);
         static void Help(){
-            Console.WriteLine("HOTD3 PC Remaster | 296\n--check --source DIR [--lang es|en]\n--install --source DIR --target NEWDIR [--lite] [--download-dx] [--lang es|en]\n--help");
+            Console.WriteLine("HOTD3 PC Remaster | 297\n--check --source DIR [--lang es|en]\n--install --source DIR --target NEWDIR [--lite] [--download-dx] [--lang es|en]\n--help");
         }
         [STAThread]
         static int Main(string[] args)

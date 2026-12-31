@@ -333,7 +333,7 @@ namespace Cases.Patch
             TextAt(g,"HD EDITION    /    REMASTER",34,483,385,29,F(16,true),Amber);
             TextAt(g,T("Campaña  ·  Contrarreloj  ·  Práctica","Campaign  ·  Time Attack  ·  Practice"),34,517,418,26,F(17),Paper);
             TextAt(g,T("Cooperativo local y online con EC Play 2.1","Local and online co-op with EC Play 2.1"),34,547,420,26,F(16),Mist);
-            TextAt(g,"BUILD 296   /   PC EU",185,603,270,34,F(13,true),Mist,TextFormatFlags.Right);
+            TextAt(g,"BUILD 297   /   PC EU",185,603,270,34,F(13,true),Mist,TextFormatFlags.Right);
             TextAt(g,"01",510,113,38,33,F(16,true),Amber);
             TextAt(g,T("Copia original de PC","Original PC installation"),546,113,489,33,F(19,true),Paper);
             TextAt(g,"02",510,205,38,38,F(16,true),Amber);

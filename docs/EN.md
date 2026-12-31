@@ -4,7 +4,7 @@
 
 ## Installation
 
-1. Close the game. Open **HOTD3-PC-Remaster-296-x64.exe** and select **EN**. Administrator rights are not required. The installer is unsigned: compare its SHA-256 with the published checksum before running it.
+1. Close the game. Open **HOTD3-PC-Remaster-297-x64.exe** and select **EN**. Administrator rights are not required. The installer is unsigned: compare its SHA-256 with the published checksum before running it.
 2. Under **Original PC installation**, select the folder containing `exe\hod3pc.exe`, `fs`, `fs2`, `media` and `mvi`. Setup looks in the usual SEGA installation location. **Check copy** verifies 624 files without installing anything.
 3. Under **New destination folder**, choose a writable location. **Browse** proposes a new subfolder in the location you select. Do not select the original folder, its subfolders or any existing folder.
 4. Choose **Full / HD** (allow 1.5 GB) or **Lite / PC** (600 MB). Full rebuilds scenery, UI and shotgun textures locally using classic filters without AI. Lite uses original PC textures and lower graphics settings. Both include the campaign, pause menu, options, trophies and EC Play. To switch from Lite to Full, install a fresh copy.
@@ -14,6 +14,8 @@
 Windows 10/11 x64, .NET Framework 4.8 for setup and a GPU supporting Direct3D 9 and Shader Model 3.0. No .NET 8 x86 installation is needed. The game engine is native AMD64 and never runs the old 32-bit game executable. No emulator required.
 
 ## Playing
+
+**Menu 297.** Navigation stays active during transitions. Scroll to move between rows, or over the left column in Options to change sections. Click the arrows to adjust a value. Hold the stick or D-pad to scroll faster through lists. Menu animation follows the display up to 144 Hz without changing gameplay speed.
 
 - **Enter** confirms. **Esc** goes back or pauses. **F3** changes the menu language. **F4** opens EC Play. **F6** toggles the performance display. **F11** or **Alt+Enter** toggles fullscreen.
 - **P1:** aim with the mouse, left click to fire and right click to reload. With XInput use the left stick, RT to fire, LT or X to reload and Start.

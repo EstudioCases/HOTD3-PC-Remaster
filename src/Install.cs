@@ -250,7 +250,7 @@ namespace Cases.Patch
                     Progress(100,T("Copia compatible. 624 archivos verificados.","Compatible installation. 624 files verified."));
                     return;
                 }
-                string id=".ec296-"+Guid.NewGuid().ToString("N");
+                string id=".ec297-"+Guid.NewGuid().ToString("N");
                 var stage=Path.Combine(parent,id);
                 if(stage.Length>179)throw new IOException(T("Usa una ruta de destino más corta.","Choose a shorter destination path."));
                 if(!CreateDirectoryW(stage,IntPtr.Zero))
